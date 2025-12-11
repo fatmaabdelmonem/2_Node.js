@@ -142,4 +142,3 @@ function getOSInfo() {
   };
 }
 console.log(getOSInfo());
-//////////////////////////////
